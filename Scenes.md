@@ -1,5 +1,3 @@
-
-# Scenes
 #### Base 
 A project including the bare requirements for running a Hololens and ROS project.
 * Configured VR settings
